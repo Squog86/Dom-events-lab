@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaporwave Tracklist &amp; Mood Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Vaporwave Tracklist &amp; Mood Lab</h1>
+
+    <!-- 1. Button changes content -->
+    <section class="card">
+      <h2>1. Vibe Status</h2>
+      <p id="vibe-text">Current Mood: Late Night VHS Static</p>
+      <button type="button" id="vibe-btn">Shift Vibe</button>
+    </section>
+
+    <!-- 2. Style changes on input -->
+    <section class="card" id="preview-box">
+      <h2>2. Live Neon Preview</h2>
+      <label for="mood-input">Type a track title or mood to light up the card:</label>
+      <input type="text" id="mood-input" placeholder="e.g., Floral Shoppe 420..." />
+      <p id="preview-output">Waiting for input...</p>
+    </section>
+
+    <!-- 3. Dynamic list (createElement + appendChild + remove bonus) -->
+    <section class="card">
+      <h2>3. Essential Tracklist Queue</h2>
+      <div class="input-row">
+        <input type="text" id="track-input" placeholder="Add a vaporwave track..." />
+        <button type="button" id="add-track-btn">Add Track</button>
+      </div>
+      <ul id="track-list">
+        <li>Macintosh Plus - Lisa Frank 420 <button type="button" class="remove-btn">Remove</button></li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
